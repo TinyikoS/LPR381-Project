@@ -1,0 +1,15 @@
+C:\Users\phook\source\repos\SantaLP\obj\Debug\net8.0\SantaLP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\phook\source\repos\SantaLP\obj\Debug\net8.0\SantaLP.AssemblyInfoInputs.cache
+C:\Users\phook\source\repos\SantaLP\obj\Debug\net8.0\SantaLP.AssemblyInfo.cs
+C:\Users\phook\source\repos\SantaLP\obj\Debug\net8.0\SantaLP.csproj.CoreCompileInputs.cache
+C:\Users\phook\source\repos\SantaLP\bin\Debug\net8.0\SantaLP.exe
+C:\Users\phook\source\repos\SantaLP\bin\Debug\net8.0\SantaLP.deps.json
+C:\Users\phook\source\repos\SantaLP\bin\Debug\net8.0\SantaLP.runtimeconfig.json
+C:\Users\phook\source\repos\SantaLP\bin\Debug\net8.0\SantaLP.dll
+C:\Users\phook\source\repos\SantaLP\bin\Debug\net8.0\SantaLP.pdb
+C:\Users\phook\source\repos\SantaLP\obj\Debug\net8.0\SantaLP.dll
+C:\Users\phook\source\repos\SantaLP\obj\Debug\net8.0\refint\SantaLP.dll
+C:\Users\phook\source\repos\SantaLP\obj\Debug\net8.0\SantaLP.pdb
+C:\Users\phook\source\repos\SantaLP\obj\Debug\net8.0\SantaLP.genruntimeconfig.cache
+C:\Users\phook\source\repos\SantaLP\obj\Debug\net8.0\ref\SantaLP.dll
+C:\Users\phook\source\repos\SantaLP\bin\Debug\net8.0\input.txt

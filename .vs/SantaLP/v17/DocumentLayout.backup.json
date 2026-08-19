@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\phook\\source\\repos\\SantaLP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FEC9C7B5-CC54-493D-BE71-3E4F4D271126}|SantaLP.csproj|c:\\users\\phook\\source\\repos\\santalp\\input.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{FEC9C7B5-CC54-493D-BE71-3E4F4D271126}|SantaLP.csproj|solutionrelative:input.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEC9C7B5-CC54-493D-BE71-3E4F4D271126}|SantaLP.csproj|c:\\users\\phook\\source\\repos\\santalp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEC9C7B5-CC54-493D-BE71-3E4F4D271126}|SantaLP.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEC9C7B5-CC54-493D-BE71-3E4F4D271126}|SantaLP.csproj|c:\\users\\phook\\source\\repos\\santalp\\output\\outputwriter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEC9C7B5-CC54-493D-BE71-3E4F4D271126}|SantaLP.csproj|solutionrelative:output\\outputwriter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEC9C7B5-CC54-493D-BE71-3E4F4D271126}|SantaLP.csproj|c:\\users\\phook\\source\\repos\\santalp\\models\\solution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEC9C7B5-CC54-493D-BE71-3E4F4D271126}|SantaLP.csproj|solutionrelative:models\\solution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEC9C7B5-CC54-493D-BE71-3E4F4D271126}|SantaLP.csproj|c:\\users\\phook\\source\\repos\\santalp\\algorithms\\primalsimplex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEC9C7B5-CC54-493D-BE71-3E4F4D271126}|SantaLP.csproj|solutionrelative:algorithms\\primalsimplex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEC9C7B5-CC54-493D-BE71-3E4F4D271126}|SantaLP.csproj|c:\\users\\phook\\source\\repos\\santalp\\algorithms\\canonicalformconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEC9C7B5-CC54-493D-BE71-3E4F4D271126}|SantaLP.csproj|solutionrelative:algorithms\\canonicalformconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEC9C7B5-CC54-493D-BE71-3E4F4D271126}|SantaLP.csproj|c:\\users\\phook\\source\\repos\\santalp\\models\\canonicalform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEC9C7B5-CC54-493D-BE71-3E4F4D271126}|SantaLP.csproj|solutionrelative:models\\canonicalform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEC9C7B5-CC54-493D-BE71-3E4F4D271126}|SantaLP.csproj|c:\\users\\phook\\source\\repos\\santalp\\models\\objectivefunction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEC9C7B5-CC54-493D-BE71-3E4F4D271126}|SantaLP.csproj|solutionrelative:models\\objectivefunction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEC9C7B5-CC54-493D-BE71-3E4F4D271126}|SantaLP.csproj|c:\\users\\phook\\source\\repos\\santalp\\models\\tableau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEC9C7B5-CC54-493D-BE71-3E4F4D271126}|SantaLP.csproj|solutionrelative:models\\tableau.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEC9C7B5-CC54-493D-BE71-3E4F4D271126}|SantaLP.csproj|c:\\users\\phook\\source\\repos\\santalp\\input\\inputparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEC9C7B5-CC54-493D-BE71-3E4F4D271126}|SantaLP.csproj|solutionrelative:input\\inputparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEC9C7B5-CC54-493D-BE71-3E4F4D271126}|SantaLP.csproj|c:\\users\\phook\\source\\repos\\santalp\\models\\linearprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEC9C7B5-CC54-493D-BE71-3E4F4D271126}|SantaLP.csproj|solutionrelative:models\\linearprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEC9C7B5-CC54-493D-BE71-3E4F4D271126}|SantaLP.csproj|c:\\users\\phook\\source\\repos\\santalp\\models\\decisionvariable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEC9C7B5-CC54-493D-BE71-3E4F4D271126}|SantaLP.csproj|solutionrelative:models\\decisionvariable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEC9C7B5-CC54-493D-BE71-3E4F4D271126}|SantaLP.csproj|c:\\users\\phook\\source\\repos\\santalp\\models\\constraint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEC9C7B5-CC54-493D-BE71-3E4F4D271126}|SantaLP.csproj|solutionrelative:models\\constraint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CanonicalForm.cs",
+              "DocumentMoniker": "C:\\Users\\phook\\source\\repos\\SantaLP\\Models\\CanonicalForm.cs",
+              "RelativeDocumentMoniker": "Models\\CanonicalForm.cs",
+              "ToolTip": "C:\\Users\\phook\\source\\repos\\SantaLP\\Models\\CanonicalForm.cs",
+              "RelativeToolTip": "Models\\CanonicalForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T17:50:14.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "input.txt",
+              "DocumentMoniker": "C:\\Users\\phook\\source\\repos\\SantaLP\\input.txt",
+              "RelativeDocumentMoniker": "input.txt",
+              "ToolTip": "C:\\Users\\phook\\source\\repos\\SantaLP\\input.txt",
+              "RelativeToolTip": "input.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-08-18T17:40:44.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PrimalSimplex.cs",
+              "DocumentMoniker": "C:\\Users\\phook\\source\\repos\\SantaLP\\Algorithms\\PrimalSimplex.cs",
+              "RelativeDocumentMoniker": "Algorithms\\PrimalSimplex.cs",
+              "ToolTip": "C:\\Users\\phook\\source\\repos\\SantaLP\\Algorithms\\PrimalSimplex.cs",
+              "RelativeToolTip": "Algorithms\\PrimalSimplex.cs",
+              "ViewState": "AgIAACQEAAAAAAAAAAAuwDAEAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T17:26:57.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CanonicalFormConverter.cs",
+              "DocumentMoniker": "C:\\Users\\phook\\source\\repos\\SantaLP\\Algorithms\\CanonicalFormConverter.cs",
+              "RelativeDocumentMoniker": "Algorithms\\CanonicalFormConverter.cs",
+              "ToolTip": "C:\\Users\\phook\\source\\repos\\SantaLP\\Algorithms\\CanonicalFormConverter.cs",
+              "RelativeToolTip": "Algorithms\\CanonicalFormConverter.cs",
+              "ViewState": "AgIAAAMBAAAAAAAAAAAiwBABAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T17:26:44.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OutputWriter.cs",
+              "DocumentMoniker": "C:\\Users\\phook\\source\\repos\\SantaLP\\Output\\OutputWriter.cs",
+              "RelativeDocumentMoniker": "Output\\OutputWriter.cs",
+              "ToolTip": "C:\\Users\\phook\\source\\repos\\SantaLP\\Output\\OutputWriter.cs",
+              "RelativeToolTip": "Output\\OutputWriter.cs",
+              "ViewState": "AgIAANQAAAAAAAAAAAAiwOEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T17:26:27.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "InputParser.cs",
+              "DocumentMoniker": "C:\\Users\\phook\\source\\repos\\SantaLP\\Input\\InputParser.cs",
+              "RelativeDocumentMoniker": "Input\\InputParser.cs",
+              "ToolTip": "C:\\Users\\phook\\source\\repos\\SantaLP\\Input\\InputParser.cs",
+              "RelativeToolTip": "Input\\InputParser.cs",
+              "ViewState": "AgIAAH0BAAAAAAAAAAAAwJUBAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T17:26:08.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Tableau.cs",
+              "DocumentMoniker": "C:\\Users\\phook\\source\\repos\\SantaLP\\Models\\Tableau.cs",
+              "RelativeDocumentMoniker": "Models\\Tableau.cs",
+              "ToolTip": "C:\\Users\\phook\\source\\repos\\SantaLP\\Models\\Tableau.cs",
+              "RelativeToolTip": "Models\\Tableau.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T17:25:52.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Solution.cs",
+              "DocumentMoniker": "C:\\Users\\phook\\source\\repos\\SantaLP\\Models\\Solution.cs",
+              "RelativeDocumentMoniker": "Models\\Solution.cs",
+              "ToolTip": "C:\\Users\\phook\\source\\repos\\SantaLP\\Models\\Solution.cs",
+              "RelativeToolTip": "Models\\Solution.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAkwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T17:25:41.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Constraint.cs",
+              "DocumentMoniker": "C:\\Users\\phook\\source\\repos\\SantaLP\\Models\\Constraint.cs",
+              "RelativeDocumentMoniker": "Models\\Constraint.cs",
+              "ToolTip": "C:\\Users\\phook\\source\\repos\\SantaLP\\Models\\Constraint.cs",
+              "RelativeToolTip": "Models\\Constraint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T17:25:28.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ObjectiveFunction.cs",
+              "DocumentMoniker": "C:\\Users\\phook\\source\\repos\\SantaLP\\Models\\ObjectiveFunction.cs",
+              "RelativeDocumentMoniker": "Models\\ObjectiveFunction.cs",
+              "ToolTip": "C:\\Users\\phook\\source\\repos\\SantaLP\\Models\\ObjectiveFunction.cs",
+              "RelativeToolTip": "Models\\ObjectiveFunction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T17:25:01.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DecisionVariable.cs",
+              "DocumentMoniker": "C:\\Users\\phook\\source\\repos\\SantaLP\\Models\\DecisionVariable.cs",
+              "RelativeDocumentMoniker": "Models\\DecisionVariable.cs",
+              "ToolTip": "C:\\Users\\phook\\source\\repos\\SantaLP\\Models\\DecisionVariable.cs",
+              "RelativeToolTip": "Models\\DecisionVariable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T17:24:41.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LinearProgram.cs",
+              "DocumentMoniker": "C:\\Users\\phook\\source\\repos\\SantaLP\\Models\\LinearProgram.cs",
+              "RelativeDocumentMoniker": "Models\\LinearProgram.cs",
+              "ToolTip": "C:\\Users\\phook\\source\\repos\\SantaLP\\Models\\LinearProgram.cs",
+              "RelativeToolTip": "Models\\LinearProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T17:24:12.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\phook\\source\\repos\\SantaLP\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\phook\\source\\repos\\SantaLP\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAEkBAAAAAAAAAAAAwG8BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T17:08:21.628Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
